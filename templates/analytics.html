@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Link Analytics</title>
+<link rel="stylesheet" href="/static/design.css">
+</head>
+<body>
+<div class="container">
+<h1>Analytics</h1>
+<div class="stats">
+<p><strong>Original URL:</strong></p>
+<p>{{ long_url }}</p>
+<p><strong>Short URL:</strong></p>
+<a href="{{ short_url }}">{{ short_url }}</a>
+<p><strong>Total Clicks:</strong></p>
+<p>{{ clicks }}</p>
+<p><strong>Expiration Date:</strong></p>
+<p>{{ expire }}</p>
+<img src="{{ qr_path }}" width="200">
+</div>
+</div>
+</body>
+</html>
