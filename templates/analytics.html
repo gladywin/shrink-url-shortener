@@ -1,23 +1,53 @@
 <!DOCTYPE html>
 <html>
-<head>
-<title>Link Analytics</title>
-<link rel="stylesheet" href="/static/design.css">
-</head>
-<body>
-<div class="container">
-<h1>Analytics</h1>
-<div class="stats">
-<p><strong>Original URL:</strong></p>
-<p>{{ long_url }}</p>
-<p><strong>Short URL:</strong></p>
-<a href="{{ short_url }}">{{ short_url }}</a>
-<p><strong>Total Clicks:</strong></p>
-<p>{{ clicks }}</p>
-<p><strong>Expiration Date:</strong></p>
-<p>{{ expire }}</p>
-<img src="{{ qr_path }}" width="200">
-</div>
-</div>
-</body>
+    <head>
+        <title>Analytics</title>
+        <link rel="stylesheet" href="/static/design.css">
+    </head>
+
+    <body>
+
+        <div class="banner">
+            <div class="banner-inner">
+                <div class="logo">SHRINK</div>
+
+                <div class="nav">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="page">
+
+            <h1 class="title"><span class="brand">Analytics</span></h1>
+
+            <div class="analytics-container">
+                <p><strong>Original Link</strong></p>
+                <p>{{ long_url }}</p>
+
+                <p><strong>Short Link</strong></p>
+                <a href="{{ short_url }}">{{ short_url }}</a>
+
+                <p><strong>Total Clicks</strong></p>
+                <p>{{ clicks }}</p>
+
+                <p><strong>Expiration Date</strong></p>
+                <p>{{ expire }}</p>
+
+                {% if qr_path %}
+                <img src="{{ qr_path }}" width="200">
+                {% endif %}
+            </div>
+
+        </div>
+
+        <footer>
+            <hr>
+
+            <p>© 2026 <span class="brand">Shrink</span>. All rights reserved</p>
+        </footer>
+
+    </body>
 </html>
